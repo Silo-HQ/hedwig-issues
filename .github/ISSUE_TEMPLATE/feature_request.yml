@@ -1,0 +1,43 @@
+name: Feature Request
+description: Suggest a feature or improvement for Hedwig
+title: "[Feature]: "
+labels: ["feature", "beta-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste real API keys, secrets, `.env` contents, or vault screenshots into an issue.**
+        For questions or open-ended ideas, start a thread in [Discussions](https://github.com/Silo-HQ/hedwig-issues/discussions).
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the workflow friction or gap you're running into.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like Hedwig to do?
+      description: Describe the behavior or feature you'd like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you work around it today?
+      description: Optional. Tell us what you currently do instead.
+
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Which plan feels right for this?
+      options:
+        - Free
+        - Pro
+        - No opinion
+    validations:
+      required: true

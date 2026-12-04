@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & Ideas (Discussions)
+    url: https://github.com/Silo-HQ/hedwig-issues/discussions
+    about: Ask questions or discuss general ideas instead of filing an issue.
+  - name: Security Vulnerability (Private Report)
+    url: https://github.com/Silo-HQ/hedwig-issues/security/advisories/new
+    about: Report a security vulnerability privately (see SECURITY.md). Never file a public issue.
